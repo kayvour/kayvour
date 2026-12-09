@@ -19,7 +19,7 @@
 | Project | About |
 |---|---|
 | [FocusPen](https://github.com/kayvour/FocusPen) | A smart pen prototype that uses motion data to recognize writing and fidgeting, with haptic feedback and live telemetry. |
-| [Cooking Assistant](https://github.com/kayvour/cooking-assistant) · [Live demo](https://cooking-assistant-phi.vercel.app/) | A recipe tool with voice navigation, spoken instructions, and automatic timers for hands-free cooking. |
+| [Sous](https://github.com/kayvour/cooking-assistant) · [Live demo](https://cooking-assistant-phi.vercel.app/) | A recipe tool with voice navigation, spoken instructions, and automatic timers for hands-free cooking. |
 | [UAV-Assisted Agricultural Pest Surveillance](https://github.com/InvictusRex/UAV-Assisted-Agricultural-Pest-Surveillance) | A team project using computer vision for day and night pest monitoring from a UAV. |
 
 ---
